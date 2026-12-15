@@ -1,0 +1,2 @@
+Streamlit AppTest: FY2025 default load PASS; FY2023 YoY N/A PASS; FY2024 filter PASS; zero application exceptions.
+Automated smoke test only; not human UAT or production assurance.
